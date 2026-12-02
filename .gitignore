@@ -1,0 +1,18 @@
+# Dataset mentah diunduh ulang oleh 01_data_prep.ipynb dari sumber aslinya
+stif-indonesia/
+indonesian-slang-lexicon/
+data/raw/
+
+# File model (besar) -> simpan di Hugging Face Hub, bukan Git
+*.gguf
+*.safetensors
+*.bin
+outputs/
+lora_model/
+checkpoints/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
